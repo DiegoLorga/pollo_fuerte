@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# dotenv environment files
+.env
+.env.*
+
+# Vite output
+dist/
+
+# VSCode
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
